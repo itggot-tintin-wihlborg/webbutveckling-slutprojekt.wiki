@@ -3,3 +3,9 @@
 Idag har jag skissat på min sida och börjat göra själva sidan. Har lyckats göra början på min header och nästa gång ska jag fortsätta på headern. Det va svårt att fixa overflow-x på min brandbar. 
 
 ***
+
+2019/04/25
+
+Idag har jag lagt till länkar för alla delsidor och börjat göra en template för hur de olika sidorna för de olika företagen ska se ut. Jag har även lagt till en info ruta med lite info på hem/info sidan. På företags sidorna har jag lagt till en produkt så jag sen ska kunna använda den som en template för resten av produkterna.
+
+***
