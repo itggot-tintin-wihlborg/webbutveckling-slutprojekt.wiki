@@ -9,3 +9,9 @@ Idag har jag skissat på min sida och börjat göra själva sidan. Har lyckats g
 Idag har jag lagt till länkar för alla delsidor och börjat göra en template för hur de olika sidorna för de olika företagen ska se ut. Jag har även lagt till en info ruta med lite info på hem/info sidan. På företags sidorna har jag lagt till en produkt så jag sen ska kunna använda den som en template för resten av produkterna.
 
 ***
+
+2019/05/02
+
+Idag har jag skapat min cart sida där man kan se de produkter man vill köpa och deras pris, har även skapat en remove och paynow knapp.
+
+***
