@@ -15,3 +15,9 @@ Idag har jag lagt till länkar för alla delsidor och börjat göra en template 
 Idag har jag skapat min cart sida där man kan se de produkter man vill köpa och deras pris, har även skapat en remove och paynow knapp.
 
 ***
+
+2019/05/09
+
+Idag gjorde jag klart item sida där jag gjorde en sida där du kan läsa lite om produkten men även göra ändringar i den. Gjorde även knappar för att ändra i mängden av produkten man vill beställa men har ej gjort så man faktiskt kan ändra mängden. 
+
+***
